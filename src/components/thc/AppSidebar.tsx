@@ -230,7 +230,11 @@ export function AppSidebar({ gaveta = false }: { gaveta?: boolean }) {
           className={cn("flex min-w-0 items-center gap-2.5", !collapsed && "flex-1")}
         >
           {collapsed ? (
-            <img src="/marca/favicon.svg" alt="TH Flow" className="h-10 w-auto shrink-0" />
+            <span
+              role="img"
+              aria-label="TH Flow"
+              className="block h-10 w-[35px] shrink-0 bg-[var(--logo-destaque,#f3af19)] [mask:url(/marca/favicon.svg)_center/contain_no-repeat]"
+            />
           ) : (
             <LogoTHFlow className="h-[46px]" />
           )}

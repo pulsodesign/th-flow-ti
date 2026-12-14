@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 
-export type ThemeId = "claro" | "escuro";
+export type ThemeId = "claro" | "escuro" | "thg-claro" | "thg-escuro";
 
 export const THEMES: {
   id: ThemeId;
@@ -11,6 +11,8 @@ export const THEMES: {
 }[] = [
   { id: "claro", label: "TH Flow Claro", className: "", padrao: true, swatch: "#eab343" },
   { id: "escuro", label: "TH Flow Escuro", className: "theme-escuro", swatch: "#4a5be0" },
+  { id: "thg-claro", label: "THG Claro", className: "theme-thg-claro", swatch: "#69c41a" },
+  { id: "thg-escuro", label: "THG Escuro", className: "theme-thg-escuro", swatch: "#06065c" },
 ];
 
 const STORAGE_KEY = "thflow:tema";
