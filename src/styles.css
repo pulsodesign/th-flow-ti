@@ -209,6 +209,153 @@
   --shadow-lift: 0 24px 60px -30px rgb(0 0 0 / 0.8);
 }
 
+/* ===== Tema THG =====
+   Paleta do guia de marca do grupo: azul-marinho #06065c e verde #69c41a como cores
+   principais; apoio em azul #0018a9 e verde-água #42dbac. Mesma estrutura dos temas
+   TH Flow (vidro, cantos arredondados), só muda a cor. */
+.theme-thg-claro {
+  --app-bg:
+    radial-gradient(1100px 700px at 100% 0%, rgb(66 219 172 / 0.22) 0%, rgb(66 219 172 / 0) 60%),
+    radial-gradient(900px 650px at 75% 100%, rgb(105 196 26 / 0.16) 0%, rgb(105 196 26 / 0) 55%),
+    linear-gradient(135deg, #ebedf3 0%, #f1f3f4 45%, #e9f5ee 100%);
+  --background: #f0f2f4;
+  --foreground: #06065c;
+  --surface: rgb(255 255 255 / 0.6);
+  --surface-2: rgb(6 6 92 / 0.05);
+
+  --card: rgb(255 255 255 / 0.6);
+  --card-foreground: #06065c;
+  --popover: #fafbfc;
+  --popover-foreground: #06065c;
+  --glass-border: rgb(255 255 255 / 0.8);
+  --tile: rgb(255 255 255 / 0.8);
+
+  --primary: #69c41a;
+  --primary-foreground: #06065c;
+  --primary-ink: #3f8a0c;
+  --selected: #06065c;
+  --highlight: #0018a9;
+  --selected-foreground: #ffffff;
+
+  --secondary: rgb(6 6 92 / 0.06);
+  --secondary-foreground: #06065c;
+
+  --muted: rgb(6 6 92 / 0.05);
+  --muted-foreground: #6e7096;
+
+  --accent: rgb(105 196 26 / 0.15);
+  --accent-foreground: #06065c;
+
+  --destructive: #d0574a;
+  --destructive-foreground: #ffffff;
+  --success: #69c41a;
+  --warning: #eab343;
+
+  --event: #42dbac;
+  --event-foreground: #10795a;
+  --holiday: #6d5bd0;
+  --holiday-foreground: #4b3aa8;
+
+  --border: rgb(6 6 92 / 0.09);
+  --input: rgb(6 6 92 / 0.14);
+  --ring: #69c41a;
+
+  --chart-1: #69c41a;
+  --chart-2: #06065c;
+  --chart-3: #42dbac;
+  --chart-4: #0018a9;
+  --chart-5: #9fa2c6;
+
+  --sidebar: rgb(255 255 255 / 0.5);
+  --sidebar-foreground: #06065c;
+  --sidebar-primary: #06065c;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgb(6 6 92 / 0.06);
+  --sidebar-accent-foreground: #06065c;
+  --sidebar-border: rgb(6 6 92 / 0.08);
+  --logo-texto: #06065c;
+  --logo-destaque: #69c41a;
+  --sidebar-ring: #69c41a;
+  --sidebar-active-icon: #69c41a;
+
+  --gradient-navy: linear-gradient(140deg, #0018a9, #06065c);
+  --gradient-accent: linear-gradient(120deg, #0018a9, #42dbac 55%, #69c41a);
+  --shadow-soft: inset 0 1px 0 rgb(255 255 255 / 0.6), 0 18px 40px -28px rgb(6 6 92 / 0.3);
+  --shadow-lift: 0 24px 60px -30px rgb(6 6 92 / 0.42);
+}
+
+/* THG escuro: azul-marinho profundo, brilho em verde e azul, verde como contraste */
+.theme-thg-escuro {
+  --app-bg:
+    radial-gradient(900px 600px at 0% 0%, rgb(66 219 172 / 0.12) 0%, rgb(66 219 172 / 0) 60%),
+    radial-gradient(800px 600px at 100% 100%, rgb(0 24 169 / 0.35) 0%, rgb(0 24 169 / 0) 55%),
+    linear-gradient(135deg, #04043a 0%, #06064a 55%, #050540 100%);
+  --background: #05053f;
+  --foreground: #f2f3fb;
+  --surface: rgb(255 255 255 / 0.06);
+  --surface-2: rgb(255 255 255 / 0.09);
+
+  --card: rgb(28 30 112 / 0.5);
+  --card-foreground: #f2f3fb;
+  --popover: #11126a;
+  --popover-foreground: #f2f3fb;
+  --glass-border: rgb(255 255 255 / 0.08);
+  --tile: rgb(40 43 135 / 0.6);
+
+  --primary: #69c41a;
+  --primary-foreground: #06065c;
+  --primary-ink: #8fdc4c;
+  --selected: #69c41a;
+  --highlight: #0018a9;
+  --selected-foreground: #06065c;
+
+  --secondary: rgb(255 255 255 / 0.08);
+  --secondary-foreground: #f2f3fb;
+
+  --muted: rgb(255 255 255 / 0.06);
+  --muted-foreground: #a6a9d4;
+
+  --accent: rgb(105 196 26 / 0.16);
+  --accent-foreground: #f2f3fb;
+
+  --destructive: #e0695b;
+  --destructive-foreground: #ffffff;
+  --success: #7fd333;
+  --warning: #eab343;
+
+  --event: #42dbac;
+  --event-foreground: #8debcd;
+  --holiday: #8f82e6;
+  --holiday-foreground: #c6bdf6;
+
+  --border: rgb(255 255 255 / 0.08);
+  --input: rgb(255 255 255 / 0.13);
+  --ring: #69c41a;
+
+  --chart-1: #69c41a;
+  --chart-2: #3d5bff;
+  --chart-3: #42dbac;
+  --chart-4: #f2f3fb;
+  --chart-5: #9fa2c6;
+
+  --sidebar: rgb(20 21 96 / 0.55);
+  --sidebar-foreground: #ecedf9;
+  --sidebar-primary: #69c41a;
+  --sidebar-primary-foreground: #06065c;
+  --sidebar-accent: rgb(255 255 255 / 0.07);
+  --sidebar-accent-foreground: #f2f3fb;
+  --sidebar-border: rgb(255 255 255 / 0.08);
+  --logo-texto: #ffffff;
+  --logo-destaque: #69c41a;
+  --sidebar-ring: #69c41a;
+  --sidebar-active-icon: #06065c;
+
+  --gradient-navy: linear-gradient(140deg, #1a35d6, #0018a9);
+  --gradient-accent: linear-gradient(120deg, #0018a9, #42dbac 55%, #69c41a);
+  --shadow-soft: inset 0 1px 0 rgb(255 255 255 / 0.05), 0 18px 40px -28px rgb(0 0 20 / 0.75);
+  --shadow-lift: 0 24px 60px -30px rgb(0 0 20 / 0.85);
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
@@ -435,6 +582,14 @@
   .theme-escuro {
     --topo-celular: #222120;
     --app-bg: linear-gradient(180deg, #222120 0%, #1d1d1e 40%, #1c1c1d 80%, #222120 100%);
+  }
+  .theme-thg-claro {
+    --topo-celular: #dff3ea;
+    --app-bg: linear-gradient(180deg, #dff3ea 0%, #ecf2f1 34%, #f0f2f4 60%, #dff3ea 100%);
+  }
+  .theme-thg-escuro {
+    --topo-celular: #07074c;
+    --app-bg: linear-gradient(180deg, #07074c 0%, #05053f 40%, #04043a 80%, #07074c 100%);
   }
   html,
   body {
