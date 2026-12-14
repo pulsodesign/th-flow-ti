@@ -565,7 +565,7 @@ export const SECOES: Secao[] = [
         id: "tema-menu",
         pergunta: "Como mudar o tema ou minimizar o menu?",
         resposta:
-          "Em Aparência, no menu, escolha o tema: TH Flow Claro, TH Flow Escuro, THG Claro ou THG Escuro. O botão ao lado do logo minimiza o menu para só os ícones.",
+          "Em Aparência, no menu, escolha o tema: THC Claro, THC Escuro, THG Claro ou THG Escuro. O botão ao lado do logo minimiza o menu para só os ícones.",
         termos: [
           "tema",
           "modo escuro",
