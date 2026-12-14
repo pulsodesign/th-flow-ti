@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 
 /**
  * Logo oficial "th flow · Gestor de projetos" em SVG inline (nítido em qualquer
- * tamanho). A casa e o "th" usam --logo-destaque (amarelo nos temas TH Flow); o texto acompanha o tema pela
+ * tamanho). A casa e o "th" usam --logo-destaque (amarelo nos temas THC); o texto acompanha o tema pela
  * variável --logo-texto. O viewBox tem uma folga para nenhuma borda ser cortada.
  */
 export function LogoTHFlow({ className }: { className?: string }) {

@@ -211,8 +211,8 @@
 
 /* ===== Tema THG =====
    Paleta do guia de marca do grupo: azul-marinho #06065c e verde #69c41a como cores
-   principais; apoio em azul #0018a9 e verde-água #42dbac. Mesma estrutura dos temas
-   TH Flow (vidro, cantos arredondados), só muda a cor. */
+   principais; apoio em azul #0018a9 e verde-água #42dbac. Mesma estrutura dos temas THC
+   (vidro, cantos arredondados), só muda a cor. */
 .theme-thg-claro {
   --app-bg:
     radial-gradient(1100px 700px at 100% 0%, rgb(66 219 172 / 0.22) 0%, rgb(66 219 172 / 0) 60%),
